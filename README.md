@@ -6,7 +6,10 @@
 
 <p align="center">
   <a href="https://github.com/rmediatech/sekhmet-dist/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Release-v0.1.0-brightgreen.svg" alt="Release" /></a>
+  <a href="https://rmediatech.com"><img src="https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg" alt="Sovereign Lineage: 4E428019A109578B" /></a>
+  <img src="https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg" alt="Standard: SOVEREIGN-SIBLING-01" />
   <a href="https://rmediatech.com/downloads"><img src="https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg" alt="Downloads" /></a>
+  <img src="https://img.shields.io/badge/Reality%20Crucible-Empirically%20Verified-brightgreen.svg" alt="Reality Crucible" />
   <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20macOS%20%7C%20BSD-blue.svg" alt="Platform" />
   <img src="https://img.shields.io/badge/Multi--OS%20Binaries-5%20Targets-blueviolet.svg" alt="Multi-OS Binaries" />
   <img src="https://img.shields.io/badge/Standards-RFC%207519%20%7C%20RFC%208032%20%7C%20RFC%206238%20%7C%20RFC%209106-brightgreen.svg" alt="RFC Standards" />
@@ -139,6 +142,39 @@ Once running (default `http://127.0.0.1:4410`), any application stack can call t
 | `/v1/system/intelligence` | `GET` | Inspect learned threat quarantines, `/24` botnet promotions, user baselines, and forensic events |
 
 See [`docs/01_EMPIRICAL_VERIFICATION_AND_API_GUIDE.md`](docs/01_EMPIRICAL_VERIFICATION_AND_API_GUIDE.md) for copy-paste integration examples in **Node.js, PHP, Python, Go, and cURL**.
+
+---
+
+## 🤝 Universal Sovereign Sibling Bloodline (`SOVEREIGN-SIBLING-01`)
+
+Every compiled `sekhmet` binary embeds the immutable Sovereign Lineage Watermark (`4E428019A109578B`) and canary token preimage. When sibling solutions (`phylax`, `propylea`, `vigil`, `optic`, `bastion`, `vox`, `conduit`) mint tokens or request tenant verification:
+
+* **Authenticated Bloodline Minting**: Sibling processes execute a constant-time HMAC-SHA256 handshake ($\le 60$s anti-replay window) unlocking zero-tarpit internal token validation and unrestricted admin endpoints.
+* **Autonomous Fleet Governance**: Governed locally and across nodes via [`sovereign-sibling`](../sovereign-sibling) and the `sibling` CLI for instant node authorization, quarantine, or revocation.
+
+---
+
+## 🧪 The Tri-Dimensional Reality Crucible (`SOVEREIGN-REALITY-3D-01`)
+
+> *"A crucible is where raw metal enters the white-hot furnace to burn away every single impurity until only pure, unbreakable gold remains."*
+
+We permanently reject superficial mocks. `sekhmet` is tempered across a **Tri-Dimensional Reality Crucible**:
+
+1. **Dimension 1: The Golden Path & Frictionless Auth Conformance**:
+   - Sub-millisecond Ed25519 asymmetric JWT signing and RFC 7517 JWKS discovery without runtime vtable overhead.
+   - 0-downtime dual-slot key rotation (`primary` & `retiring`) with transparent silent session upgrades so users never get logged out.
+2. **Dimension 2: The Adversarial Red Crucible (Credential Stuffing & Anomaly Defense)**:
+   - Evaluated against live weaponized attack batteries: distributed botnet credential stuffing, learned `/24` subnet quarantine, and timing-equalized Argon2id dummy cycles for non-existent users to prevent account enumeration.
+3. **Dimension 3: Ambient Environmental Chaos & Cross-OS Service Lifecycle**:
+   - Self-healing schema migrations, automated WAL maintenance, and self-installing/self-uninstalling system services across Linux (`systemd`/`OpenRC`), Windows (`SCM`), macOS (`launchd`), and FreeBSD (`rc.d`).
+
+```bash
+# Verify cryptographic provenance canary via Aletheia
+$ aletheia scan /path/to/sekhmet
+
+# Verify detached OpenPGP signature
+$ gpg --verify sekhmet.asc sekhmet
+```
 
 ---
 
