@@ -60,14 +60,24 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 | **macOS (Intel)** | `x86_64` | `7a0368d8c82fe1edf9cd2ebd2bc9ef1e2749f811f2eb2b1787cde25a18a0b321` | [Download (5.4 MB)](https://rmediatech.com/bin/sekhmet-darwin-x86_64) |
 | **macOS (Apple Silicon)** | `aarch64` | `1e13ccae4bace3b13a540260ce7215880abb4680464cc29d56e5884ccfefe042` | [Download (5.3 MB)](https://rmediatech.com/bin/sekhmet-darwin-arm64) |
 
-### 1-Click Stream Download & Installation
+### Direct Download & Installation (Linux, Windows & macOS)
 ```bash
-# 1-Click Stream Install
-curl -sSL https://rmediatech.com/install/sekhmet | sh
-
-# Or Direct Binary Download
-curl -sSL https://rmediatech.com/bin/sekhmet -o sekhmet
+# Linux (x86_64 — swap to linux-aarch64 for ARM64)
+curl -sSL https://github.com/rmediatech/sekhmet-dist/releases/download/v0.2.0/sekhmet-v0.2.0-linux-x86_64 -o sekhmet
 chmod +x sekhmet
+```
+
+```powershell
+# Windows (x86_64 Standalone PE — PowerShell)
+Invoke-WebRequest -Uri "https://github.com/rmediatech/sekhmet-dist/releases/download/v0.2.0/sekhmet-v0.2.0-windows-x86_64.exe" -OutFile "sekhmet.exe"
+Get-FileHash .\sekhmet.exe -Algorithm SHA256
+```
+
+```bash
+# macOS (Apple Silicon — swap to macos-x86_64 for Intel)
+curl -sSL https://github.com/rmediatech/sekhmet-dist/releases/download/v0.2.0/sekhmet-v0.2.0-macos-aarch64 -o sekhmet
+chmod +x sekhmet
+xattr -d com.apple.quarantine sekhmet 2>/dev/null || true
 ```
 
 ### Cryptographic Verification (`SOVEREIGN-SIGN-01`)
@@ -75,7 +85,7 @@ All releases are cryptographically sealed by `Rick Walker (Sovereign Release Sig
 
 ```bash
 # 1. Import the Sovereign Release Public Key
-curl -sSL https://rmediatech.com/SOVEREIGN_RELEASE_KEY.asc | gpg --import
+curl -sSL https://github.com/rmediatech/sekhmet-dist/releases/download/v0.2.0/SOVEREIGN_RELEASE_KEY.asc | gpg --import
 
 # 2. Verify the Master Checksum Manifest Signature
 gpg --verify SHA256SUMS.asc SHA256SUMS
@@ -90,19 +100,37 @@ sha256sum -c SHA256SUMS
 
 ### Step 1: Generate & Validate SST Configuration (`sekhmet.yaml`)
 ```bash
-sekhmet config init --out ./sekhmet.yaml
-sekhmet config validate --config ./sekhmet.yaml
+# Linux / macOS
+./sekhmet config init --out ./sekhmet.yaml
+./sekhmet config validate --config ./sekhmet.yaml
+```
+
+```powershell
+# Windows (PowerShell)
+.\sekhmet.exe config init --out .\sekhmet.yaml
+.\sekhmet.exe config validate --config .\sekhmet.yaml
 ```
 
 ### Step 2: Run Interactively or Install as an OS Service
 ```bash
-# Run directly in the foreground
-sekhmet serve --config ./sekhmet.yaml
+# Run directly in the foreground (Linux / macOS)
+./sekhmet serve --config ./sekhmet.yaml
 
-# Preview, install, or uninstall native OS service (systemd | openrc | freebsd | windows | macos)
-sekhmet service preview --config ./sekhmet.yaml --os systemd
-sudo sekhmet service install --config ./sekhmet.yaml --os systemd
-sudo sekhmet service uninstall --config ./sekhmet.yaml --os systemd
+# Preview, install, or uninstall native OS service (systemd | openrc | freebsd | macos)
+./sekhmet service preview --config ./sekhmet.yaml --os systemd
+sudo ./sekhmet service install --config ./sekhmet.yaml --os systemd
+sudo ./sekhmet service uninstall --config ./sekhmet.yaml --os systemd
+```
+
+```powershell
+# Run directly in the foreground (Windows PowerShell)
+.\sekhmet.exe serve --config .\sekhmet.yaml
+
+# Install or uninstall native Windows Service (run as Administrator)
+.\sekhmet.exe service preview --config .\sekhmet.yaml --os windows
+.\sekhmet.exe service install --config .\sekhmet.yaml --os windows
+.\sekhmet.exe service uninstall --config .\sekhmet.yaml --os windows
+```
 
 # Zero-Downtime Ed25519 Key Ring Management (Status, Rotate, or Bring-Your-Own-Key Import)
 sekhmet key status --config ./sekhmet.yaml
