@@ -2,6 +2,14 @@
 
 All notable changes to the official pre-compiled distribution of `sekhmet` are documented in this file.
 
+## [v0.2.0] — 2026-12-02
+
+### Added & Re-Architected (`SOVEREIGN-CHANGELOG-E2E-01`)
+- **`[Telemetry / CLI]` Unified `sovereign-telemetry` SST & Standardized Sovereign Help / 5-Lens CLI**:
+  - *Root Cause Dissection*: Auth telemetry and CLI diagnostics lacked unified SST emission and consistent multi-format output across siblings.
+  - *Architectural & Mathematical Resolution*: Integrated `sovereign-telemetry` SST engine, standardized UNIX man-page / 4-format / 5-lens CLI introspection, and compiled dual-signed 5-OS standalone binaries (`linux-x86_64`, `linux-aarch64`, `windows-x86_64`, `macos-x86_64`, `macos-aarch64`).
+  - *Empirical Verification*: Cross-compiled 5-OS release matrix verified and detached GPG signed (`4E428019A109578B`).
+
 ## [v0.1.0] — 2026-11-26
 
 ### Added & Re-Architected (`SOVEREIGN-CHANGELOG-E2E-01`)

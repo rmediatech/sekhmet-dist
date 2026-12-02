@@ -5,7 +5,7 @@
 <h1 align="center">SEKHMET (`sekhmet-dist`) — Universal Sovereign Auth & Identity Engine</h1>
 
 <p align="center">
-  <a href="https://github.com/rmediatech/sekhmet-dist/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Release-v0.1.0-brightgreen.svg" alt="Release" /></a>
+  <a href="https://github.com/rmediatech/sekhmet-dist/releases/tag/v0.2.0"><img src="https://img.shields.io/badge/Release-v0.2.0-brightgreen.svg" alt="Release" /></a>
   <a href="https://rmediatech.com"><img src="https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg" alt="Sovereign Lineage: 4E428019A109578B" /></a>
   <img src="https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg" alt="Standard: SOVEREIGN-SIBLING-01" />
   <a href="https://rmediatech.com/downloads"><img src="https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg" alt="Downloads" /></a>
@@ -54,11 +54,11 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Target Operating System | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `318a78d5037e45e982ef7c5ecf7b932e85cc228c53d26502ff463485d1e2c1d6` | [Download (4.9 MB)](https://rmediatech.com/bin/sekhmet) |
-| **Linux (ARM64 Static)** | `aarch64` | `a0f33f638c8a6102639eb585315e684696ef1c449b12074999ad268e286c911c` | [Download (4.1 MB)](https://rmediatech.com/bin/sekhmet?arch=aarch64) |
-| **Windows (Standalone PE)** | `x86_64` | `1d8cd80e8d2bd47be305c76aa737ee9f4290b27cdffb4248bce44f36afd9aba3` | [Download (4.5 MB)](https://rmediatech.com/bin/sekhmet.exe) |
-| **macOS (Intel)** | `x86_64` | `0844db842949a8c004c3a56bca168f312d727dd6298dbfb9c36713e4836ee5c3` | [Download (4.4 MB)](https://rmediatech.com/bin/sekhmet-darwin-x86_64) |
-| **macOS (Apple Silicon)** | `aarch64` | `c5aa964fb4063d496d25144cd950fc2ffd8b3c993680eed73e0b98ade85299ce` | [Download (4.3 MB)](https://rmediatech.com/bin/sekhmet-darwin-arm64) |
+| **Linux (Static Musl)** | `x86_64` | `63b23e973742f770a088419a187dff4e49b6a23a6e37a4d30f06636c7fca113a` | [Download (4.5 MB)](https://rmediatech.com/bin/sekhmet) |
+| **Linux (ARM64 Static)** | `aarch64` | `cbe8d4312318e73943c834000974a48b5bf9af9a452eeb9c7b61e49dacd6a726` | [Download (4.2 MB)](https://rmediatech.com/bin/sekhmet?arch=aarch64) |
+| **Windows (Standalone PE)** | `x86_64` | `3a357a7a25a74bd99dd38cc317ca48136d1734acd2c2c9d59f49f61b6e8e8a42` | [Download (5.8 MB)](https://rmediatech.com/bin/sekhmet.exe) |
+| **macOS (Intel)** | `x86_64` | `7a0368d8c82fe1edf9cd2ebd2bc9ef1e2749f811f2eb2b1787cde25a18a0b321` | [Download (5.4 MB)](https://rmediatech.com/bin/sekhmet-darwin-x86_64) |
+| **macOS (Apple Silicon)** | `aarch64` | `1e13ccae4bace3b13a540260ce7215880abb4680464cc29d56e5884ccfefe042` | [Download (5.3 MB)](https://rmediatech.com/bin/sekhmet-darwin-arm64) |
 
 ### 1-Click Stream Download & Installation
 ```bash
