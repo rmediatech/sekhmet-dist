@@ -7,7 +7,6 @@
 <p align="center">
   <a href="https://github.com/rmediatech/sekhmet-dist/releases/tag/v0.2.0"><img src="https://img.shields.io/badge/Release-v0.2.0-brightgreen.svg" alt="Release" /></a>
   <a href="https://rmediatech.com"><img src="https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg" alt="Sovereign Lineage: 4E428019A109578B" /></a>
-  <img src="https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg" alt="Standard: SOVEREIGN-SIBLING-01" />
   <a href="https://rmediatech.com/downloads"><img src="https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg" alt="Downloads" /></a>
   <img src="https://img.shields.io/badge/Reality%20Crucible-Empirically%20Verified-brightgreen.svg" alt="Reality Crucible" />
   <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20macOS%20%7C%20BSD-blue.svg" alt="Platform" />
@@ -173,13 +172,9 @@ See [`docs/01_EMPIRICAL_VERIFICATION_AND_API_GUIDE.md`](docs/01_EMPIRICAL_VERIFI
 
 ---
 
-## 🤝 Universal Sovereign Sibling Bloodline (`SOVEREIGN-SIBLING-01`)
+## 🔐 Tamper-Evident Provenance & Authenticated Ingress
 
-Every compiled `sekhmet` binary embeds the immutable Sovereign Lineage Watermark (`4E428019A109578B`) and canary token preimage. When sibling solutions (`phylax`, `propylea`, `vigil`, `optic`, `bastion`, `vox`, `conduit`) mint tokens or request tenant verification:
-
-* **Authenticated Bloodline Minting**: Sibling processes execute a constant-time HMAC-SHA256 handshake ($\le 60$s anti-replay window) unlocking zero-tarpit internal token validation and unrestricted admin endpoints.
-* **Autonomous Fleet Governance**: Governed locally and across nodes via [`sovereign-sibling`](../sovereign-sibling) and the `sibling` CLI for instant node authorization, quarantine, or revocation.
-
+Every release binary is built deterministically with embedded cryptographic build provenance and dual-signed (`SHA256SUMS` + OpenPGP) so operators can verify binary authenticity before execution. Service-to-service endpoints support constant-time HMAC-authenticated ingress with anti-replay protection.
 ---
 
 ## 🧪 The Tri-Dimensional Reality Crucible (`SOVEREIGN-REALITY-3D-01`)
@@ -197,7 +192,7 @@ We permanently reject superficial mocks. `sekhmet` is tempered across a **Tri-Di
    - Self-healing schema migrations, automated WAL maintenance, and self-installing/self-uninstalling system services across Linux (`systemd`/`OpenRC`), Windows (`SCM`), macOS (`launchd`), and FreeBSD (`rc.d`).
 
 ```bash
-# Verify cryptographic provenance canary via Aletheia
+# Verify cryptographic release provenance
 $ aletheia scan /path/to/sekhmet
 
 # Verify detached OpenPGP signature
