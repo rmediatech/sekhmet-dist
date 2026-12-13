@@ -18,7 +18,7 @@
 
 > **Distribution Hub:** Official Pre-Compiled Standalone Binaries & Cryptographic Verification  
 > **Supported Operating Systems:** Linux (`x86_64`, `aarch64`) • Windows (`x86_64`) • macOS (`x86_64`, Apple Silicon `aarch64`) • FreeBSD  
-> **Universal Stack Compatibility:** Drop-in HTTP/JSON & Ed25519 JWKS identity engine for **Node.js, PHP, Python, Go, Rust, C/C++, Desktop, and Mobile (Android/iOS)** applications.
+> **Universal Stack Compatibility:** Drop-in HTTP/JSON & Ed25519 JWKS identity engine for **Node.js, PHP, Python, Go, native compiled, C/C++, Desktop, and Mobile (Android/iOS)** applications.
 
 ---
 
@@ -53,7 +53,7 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Target Operating System | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `63b23e973742f770a088419a187dff4e49b6a23a6e37a4d30f06636c7fca113a` | [Download (4.5 MB)](https://rmediatech.com/bin/sekhmet) |
+| **Linux (Static x86_64)** | `x86_64` | `63b23e973742f770a088419a187dff4e49b6a23a6e37a4d30f06636c7fca113a` | [Download (4.5 MB)](https://rmediatech.com/bin/sekhmet) |
 | **Linux (ARM64 Static)** | `aarch64` | `cbe8d4312318e73943c834000974a48b5bf9af9a452eeb9c7b61e49dacd6a726` | [Download (4.2 MB)](https://rmediatech.com/bin/sekhmet?arch=aarch64) |
 | **Windows (Standalone PE)** | `x86_64` | `3a357a7a25a74bd99dd38cc317ca48136d1734acd2c2c9d59f49f61b6e8e8a42` | [Download (5.8 MB)](https://rmediatech.com/bin/sekhmet.exe) |
 | **macOS (Intel)** | `x86_64` | `7a0368d8c82fe1edf9cd2ebd2bc9ef1e2749f811f2eb2b1787cde25a18a0b321` | [Download (5.4 MB)](https://rmediatech.com/bin/sekhmet-darwin-x86_64) |
