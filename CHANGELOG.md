@@ -2,6 +2,13 @@
 
 All notable changes to the official pre-compiled distribution of `sekhmet` are documented in this file.
 
+## [v0.2.0] — 2027-01-01 (Clean-Room Hardening)
+
+### Fixed & Verified
+- **Real Peer IP (`ConnectInfo<SocketAddr>`) & System Endpoint Access Control**:
+  - Remote clients no longer collapse to `127.0.0.1` when `trust_forwarded_headers = false`, and `X-Forwarded-For` is honored strictly from loopback reverse proxies.
+  - `/v1/system/intelligence`, `/v1/system/self-heal`, and `/v1/audit/verify` now require loopback origin or a valid `Bearer` Ed25519 JWT (`401 Unauthorized` for unauthenticated remote callers).
+
 ## [v0.2.0] — 2026-12-02
 
 ### Added & Re-Architected (`SOVEREIGN-CHANGELOG-E2E-01`)
